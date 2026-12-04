@@ -5,7 +5,7 @@ This project analyzes retail transaction data (`master_dataset.csv`, 100 orders 
 
 
 ## Repository Contents
-* [`grouping_analysis.ipynb`](./grouping_analysis.ipynb) — Complete Jupyter Notebook containing data validation, `groupby` aggregations, quartile segmentation, and weekly time-series resampling.
+* [`grouping_analysis_.ipynb`](./grouping_analysis_.ipynb) — Complete Jupyter Notebook containing data validation, `groupby` aggregations, quartile segmentation, and weekly time-series resampling.
 * [`master_dataset.csv`](./master_dataset.csv) — Original retail order dataset (100 records across 10 columns).
 * [`customer_summary.csv`](./customer_summary.csv) — Customer-level summary of total quantity, total revenue, and unique products purchased.
 * [`weekly_sales.csv`](./weekly_sales.csv) — Weekly revenue, order count, and average order value summary.
